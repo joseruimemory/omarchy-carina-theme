@@ -1,0 +1,39 @@
+# Carina · Cavidade escura — Omarchy theme, 25 Dez 2026
+mode = "dark"
+
+accent = "#d8705c"
+selection = "#3a3258"
+muted = "#85829d"
+
+splash_background = "#160f25"
+splash_accent = "#d8705c"
+splash_foreground = "#bccce2"
+
+background = "#160f25"
+dark_background = "#110b1e"
+darker_background = "#0c0717"
+lighter_background = "#201933"
+
+foreground = "#bccce2"
+dark_foreground = "#8989a4"
+light_foreground = "#a5b6ce"
+bright_foreground = "#e1ebf2"
+
+red = "#d0567d"
+yellow = "#ecca81"
+orange = "#e58f62"
+green = "#a2dcc2"
+cyan = "#7bd9e9"
+blue = "#849dd9"
+magenta = "#d1b7fd"
+brown = "#87544b"
+
+bright_red = "#fd86a0"
+bright_yellow = "#f3e1a8"
+bright_green = "#bfefd1"
+bright_cyan = "#a2f0fe"
+bright_blue = "#96b8ee"
+bright_magenta = "#e9d5fd"
+
+hyprland_active_border = "rgba(d8705cff)"
+hyprland_inactive_border = "rgba(85829daa)"
