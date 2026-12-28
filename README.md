@@ -1,6 +1,6 @@
 # Carina
 
-A dark theme for [Omarchy](https://omarchy.org), from two NASA images of the sky.
+A dark theme for [Omarchy](https://omarchy.org), from NASA's Roman Space Telescope image of the Carina Nebula Complex.
 
 ![Carina](preview.png)
 
@@ -16,10 +16,14 @@ omarchy theme install https://github.com/joseruimemory/omarchy-carina-theme
 
 Two backgrounds are included: 16:10 for laptops and 16:9 for external screens.
 
+Each one has an intro: a five-second approach through the full Roman image that settles on the still. It plays at login and when you switch to the theme. To turn intros off: `omarchy theme bg intro disable`.
+
 ## Credits
 
-Background images: NASA.
+Background images and intros: cropped and animated from [Carina Nebula Complex](https://science.nasa.gov/asset/roman/carina-nebula-complex/), taken by NASA's Nancy Grace Roman Space Telescope.
+
+Credits: NASA, STScI, Caltech/IPAC. Image processing: Joseph DePasquale (STScI), Alyssa Pagan (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC).
 
 ## License
 
-The colours (`colors.toml`) are under the MIT License (see `LICENSE`). The background images in `backgrounds/` are NASA imagery, used under [NASA's media usage guidelines](https://www.nasa.gov/nasa-brand-center/images-and-media/).
+The colours (`colors.toml`) are under the MIT License (see `LICENSE`). The background images and intros in `backgrounds/` are NASA imagery, used under [NASA's media usage guidelines](https://www.nasa.gov/nasa-brand-center/images-and-media/).
